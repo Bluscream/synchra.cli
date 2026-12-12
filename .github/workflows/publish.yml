@@ -61,7 +61,7 @@ jobs:
         # Use simple pyinstaller command, as it's more cross-platform compatible
         pyinstaller --onefile --name ${{ matrix.binary_name }} --clean synchra_cli/main.py
     - name: Upload Binary to Release
-      uses: softprops/action-gh-release@v2
+      uses: softprops/action-gh-release@v3
       with:
         files: dist/${{ matrix.binary_name }}
       env:
